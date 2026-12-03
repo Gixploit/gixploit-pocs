@@ -1,7 +1,7 @@
 # Gixploit - Proof of Concept Repository
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Website](https://img.shields.io/badge/Website-gixploit.com-blue)](https://gixploit.com/pocs/)
+[![Website](https://img.shields.io/badge/Website-gixploit.com-blue)](https://gixploit.com/pocs)
 
 Este repositorio contiene las Pruebas de Concepto (PoC) y scripts de explotación documentados en **[Gixploit](https://gixploit.com)**.
 
@@ -11,7 +11,7 @@ Este repositorio contiene las Pruebas de Concepto (PoC) y scripts de explotació
 
 Para buscar por **CVE**, **tipo de vulnerabilidad (LPE, RCE, Web)**, **sistema operativo** etc. 
 
-Visita: **[Gixploit - PoCs](https://gixploit.com/pocs/)**.
+Visita: **[Gixploit - PoCs](https://gixploit.com/pocs)**.
 
 ---
 
